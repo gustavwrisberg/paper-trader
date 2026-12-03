@@ -1447,3 +1447,7 @@ date,ticker,action,shares,price,value,reason
 2026-12-02,SHEL,BUY,25.204898,99.2455,2501.47,"New entry — rank #2 (+16.8% 90d momentum, rank #2)"
 2026-12-02,BRK-B,SELL,0.008993,573.285,5.16,"Trim to equal weight (+15.3% 90d momentum, rank #3)"
 2026-12-02,AMZN,SELL,9.557033,261.7499,2501.55,"Dropped from top 3 (rank #4, +13.1%)"
+2026-12-03,MSFT,BUY,0.014787,466.64,6.9,"Add to position — rank #1 (+19.1% 90d momentum, rank #1)"
+2026-12-03,SHEL,BUY,0.041901,97.995,4.11,"Add to position — rank #2 (+15.6% 90d momentum, rank #2)"
+2026-12-03,AMZN,BUY,9.55623,258.895,2474.06,"New entry — rank #3 (+12.1% 90d momentum, rank #3)"
+2026-12-03,BRK-B,SELL,4.363402,569.525,2485.07,"Dropped from top 3 (rank #4, +11.2%)"
