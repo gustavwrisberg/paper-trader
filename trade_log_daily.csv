@@ -1486,3 +1486,5 @@ date,ticker,action,shares,price,value,reason
 2026-12-15,SHEL,BUY,0.100746,90.58,9.13,"Add to position — rank #3 (+4.1% 90d momentum, rank #3)"
 2026-12-15,AMZN,SELL,6.193502,254.0,1573.15,"Dropped from top 3 (rank #4, -7.5%)"
 2026-12-16,BTC,BUY,0.0,44238.6,0.0,"New entry — rank #1 (-31.8% 90d momentum, rank #1)"
+2026-12-16,SHEL,SELL,12.868237,89.88,1156.6,"Trim to equal weight (+3.3% 90d momentum, rank #1)"
+2026-12-16,BTC,BUY,0.026145,44238.6,1156.6,"Add to position — rank #2 (-31.8% 90d momentum, rank #2)"
