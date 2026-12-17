@@ -1492,3 +1492,4 @@ date,ticker,action,shares,price,value,reason
 2026-12-16,BRK-B,SELL,0.048224,558.17,26.92,"Trim to equal weight (+5.4% 90d momentum, rank #2)"
 2026-12-16,SHEL,BUY,13.099155,89.39,1170.93,"Add to position — rank #3 (+1.0% 90d momentum, rank #3)"
 2026-12-16,BTC,SELL,0.026145,43949.8,1149.07,"Dropped from top 3 (rank #17, -31.2%)"
+2026-12-17,BTC,BUY,0.0,43980.8,0.0,"New entry — rank #1 (-31.2% 90d momentum, rank #1)"
