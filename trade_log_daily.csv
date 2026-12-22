@@ -1521,3 +1521,6 @@ date,ticker,action,shares,price,value,reason
 2026-12-21,SIEGY,SELL,0.0,138.44,0.0,"Dropped from top 3 (rank #12, -15.6%)"
 2026-12-21,BTC,SELL,0.0,44873.4,0.0,"Dropped from top 3 (rank #17, -29.2%)"
 2026-12-21,SBGSY,SELL,0.0,49.54,0.0,"Dropped from top 3 (rank #18, -30.5%)"
+2026-12-22,BRK-B,BUY,0.002832,583.47,1.65,"Add to position — rank #1 (+15.8% 90d momentum, rank #1)"
+2026-12-22,AAPL,BUY,0.084638,341.575,28.91,"Add to position — rank #2 (+11.7% 90d momentum, rank #2)"
+2026-12-22,SHEL,SELL,0.313508,97.485,30.56,"Trim to equal weight (+8.6% 90d momentum, rank #3)"
