@@ -1553,3 +1553,6 @@ date,ticker,action,shares,price,value,reason
 2026-12-28,BRK-B,SELL,0.007479,589.19,4.41,"Trim to equal weight (+17.9% 90d momentum, rank #1)"
 2026-12-28,AAPL,BUY,0.04367,343.76,15.01,"Add to position — rank #2 (+8.6% 90d momentum, rank #2)"
 2026-12-28,SHEL,SELL,0.107646,98.52,10.61,"Trim to equal weight (+7.0% 90d momentum, rank #3)"
+2026-12-29,BRK-B,BUY,0.000948,590.88,0.56,"Add to position — rank #1 (+18.9% 90d momentum, rank #1)"
+2026-12-29,AAPL,BUY,0.029953,343.4,10.29,"Add to position — rank #2 (+10.4% 90d momentum, rank #2)"
+2026-12-29,SHEL,SELL,0.109273,99.255,10.85,"Trim to equal weight (+6.8% 90d momentum, rank #3)"
