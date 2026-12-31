@@ -1565,3 +1565,6 @@ date,ticker,action,shares,price,value,reason
 2026-12-30,SIEGY,SELL,0.0,140.56,0.0,"Dropped from top 3 (rank #11, -14.1%)"
 2026-12-30,SBGSY,SELL,0.0,50.14,0.0,"Dropped from top 3 (rank #17, -27.6%)"
 2026-12-30,BTC,SELL,0.0,48272.6,0.0,"Dropped from top 3 (rank #19, -38.4%)"
+2026-12-31,MHVYF,BUY,0.0,21.53,0.0,"New entry — rank #1 (-13.6% 90d momentum, rank #1)"
+2026-12-31,SIEGY,BUY,0.0,140.6,0.0,"New entry — rank #2 (-14.1% 90d momentum, rank #2)"
+2026-12-31,SBGSY,BUY,0.0,50.23,0.0,"New entry — rank #3 (-27.4% 90d momentum, rank #3)"
