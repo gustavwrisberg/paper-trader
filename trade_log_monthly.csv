@@ -186,3 +186,8 @@ date,ticker,action,shares,price,value,reason
 2026-12-31,MHVYF,BUY,0.0,21.53,0.0,"New entry — rank #1 (-13.6% 90d momentum, rank #1)"
 2026-12-31,SIEGY,BUY,0.0,140.6,0.0,"New entry — rank #2 (-14.1% 90d momentum, rank #2)"
 2026-12-31,SBGSY,BUY,0.0,50.23,0.0,"New entry — rank #3 (-27.4% 90d momentum, rank #3)"
+2026-12-31,BRK-B,BUY,0.020077,586.095,11.77,"Add to position — rank #1 (+16.2% 90d momentum, rank #1)"
+2026-12-31,AAPL,BUY,0.017591,337.03,5.93,"Add to position — rank #2 (+8.7% 90d momentum, rank #2)"
+2026-12-31,SHEL,SELL,0.178378,99.205,17.7,"Trim to equal weight (+7.5% 90d momentum, rank #3)"
+2026-12-31,SIEGY,SELL,0.0,138.8,0.0,"Dropped from top 3 (rank #12, -15.0%)"
+2026-12-31,SBGSY,SELL,0.0,49.78,0.0,"Dropped from top 3 (rank #17, -26.9%)"
